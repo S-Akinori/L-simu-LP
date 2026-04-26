@@ -1,0 +1,49 @@
+---
+import SectionHead from "../shared/SectionHead.astro";
+
+const bullets = [
+  { label: "対応シミュレーション", value: "慰謝料・保険料・<br />車両鑑定・示談金" },
+  { label: "構築方法", value: "完全ノーコード<br />ドラッグ&ドロップ" },
+  { label: "対応プラットフォーム", value: "LINE公式アカウント<br />（API連携）" },
+  { label: "最短稼働日数", value: "3営業日〜<br />（テンプレ利用時）" },
+];
+---
+
+<section class="sec" id="service">
+  <div class="container">
+    <SectionHead
+      eyebrow="SERVICE"
+      title="<em>L-Simu</em>とは？"
+      lead="シミュレーション機能を、ノーコードで公式LINEに実装できるSaaSプラットフォーム。見込み客が「気になったその瞬間」に診断を受けられる接点を、誰でも構築できます。"
+    />
+    <div class="service__diagram">
+      <div class="service__flow">
+        <div class="service__node service__node--user">
+          <div class="service__node-icon">👤</div>
+          <div class="service__node-title">見込み客</div>
+          <div class="service__node-desc">事故被害者<br />ご家族・関係者</div>
+        </div>
+        <div class="service__arrow">→</div>
+        <div class="service__node service__node--core">
+          <div class="service__node-icon">💬</div>
+          <div class="service__node-title">L-Simu × 公式LINE</div>
+          <div class="service__node-desc">対話形式で診断<br />即時に結果を提示</div>
+        </div>
+        <div class="service__arrow">→</div>
+        <div class="service__node service__node--biz">
+          <div class="service__node-icon">🏢</div>
+          <div class="service__node-title">貴事務所</div>
+          <div class="service__node-desc">温度感の高い<br />見込み客リスト</div>
+        </div>
+      </div>
+      <div class="service__bullets">
+        {bullets.map((bullet) => (
+          <div class="service__bullet">
+            <div class="service__bullet-label">{bullet.label}</div>
+            <div class="service__bullet-value" set:html={bullet.value} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

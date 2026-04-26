@@ -1,0 +1,9 @@
+---
+const { eyebrow, title, lead } = Astro.props;
+---
+
+<div class="sec__head">
+  {eyebrow && <div class="sec__eyebrow">{eyebrow}</div>}
+  <h2 class="sec__title" set:html={title} />
+  {lead && <p class="sec__lead">{lead}</p>}
+</div>

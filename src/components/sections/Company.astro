@@ -1,0 +1,22 @@
+---
+const rows = [
+  ["会社名", "株式会社A-Key"],
+  ["所在地", "〒106-0032 東京都港区六本木7-11-17-302"],
+  ["設立", "2023年3月"],
+  ["代表者", "代表取締役 佐保田晃功"],
+];
+---
+
+<section class="company" id="company">
+  <div class="container">
+    <h2 class="company__title">運営会社情報</h2>
+    <dl class="company__table">
+      {rows.map(([term, desc]) => (
+        <div class="company__row">
+          <dt>{term}</dt>
+          <dd>{desc}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>

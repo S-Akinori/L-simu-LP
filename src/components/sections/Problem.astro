@@ -1,0 +1,26 @@
+---
+const items = [
+  { num: "01", quote: "問い合わせの取りこぼし", desc: "営業時間外の電話・メール対応ができず、競合に流れてしまう。深夜・休日の見込み客との接点が作れない。" },
+  { num: "02", quote: "見積算出に時間がかかる", desc: "慰謝料・保険料の試算に毎回数十分。担当者が変わると算出基準もバラバラで、対応品質が安定しない。" },
+  { num: "03", quote: "LINE活用が手付かず", desc: "公式LINEは作ったが配信のみ。シナリオ設計や自動応答の構築は専門知識が必要で、外注費もかさむ。" },
+];
+---
+
+<section class="problem">
+  <div class="container">
+    <h2 class="problem__title">交通事故関連の業務、<br />こんな<em>お悩み</em>ありませんか？</h2>
+    <div class="problem__cards">
+      {items.map((item) => (
+        <div class="p-card">
+          <div class="p-card__num">{item.num}</div>
+          <div class="p-card__quote">{item.quote}</div>
+          <div class="p-card__desc">{item.desc}</div>
+        </div>
+      ))}
+    </div>
+    <div class="problem__bridge">
+      <div class="problem__bridge-arrow">▼</div>
+      <div class="problem__bridge-text">その課題、<em>L-Simu</em>がまるごと解決します</div>
+    </div>
+  </div>
+</section>

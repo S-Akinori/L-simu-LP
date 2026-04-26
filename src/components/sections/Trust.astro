@@ -1,0 +1,14 @@
+---
+const logos = ["○○法律事務所", "△△行政書士法人", "□□保険代理店", "CarAppraisal Inc.", "事故相談センター", "Legal Tech Co."];
+---
+
+<section class="trust">
+  <div class="container">
+    <div class="trust__inner">
+      <div class="trust__label">各業界の<br />事務所が導入</div>
+      <div class="trust__logos">
+        {logos.map((logo) => <div class="trust__logo">{logo}</div>)}
+      </div>
+    </div>
+  </div>
+</section>

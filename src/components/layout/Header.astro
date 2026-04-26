@@ -1,0 +1,21 @@
+---
+const { ctaLabel = "無料デモを試す" } = Astro.props;
+---
+
+<header class="lp-header">
+  <div class="lp-header__inner">
+    <a href="#" class="lp-logo">
+      <span class="lp-logo__mark">L</span>
+      <span>L-Simu</span>
+      <span class="lp-logo__sub">エルシミュ</span>
+    </a>
+    <nav class="lp-nav">
+      <a href="#service">サービス</a>
+      <a href="#features">特徴</a>
+      <a href="#demo">デモ</a>
+      <a href="#cases">事例</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://lin.ee/Ylkgx2M" class="lp-nav__cta">{ctaLabel} <span>›</span></a>
+    </nav>
+  </div>
+</header>

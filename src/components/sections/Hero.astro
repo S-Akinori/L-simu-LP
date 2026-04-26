@@ -1,0 +1,63 @@
+---
+import PhoneMock from "../shared/PhoneMock.astro";
+import LineHeader from "../shared/LineHeader.astro";
+
+const { ctaLabel = "無料デモを試す", layout = "split" } = Astro.props;
+const sectionClass = `hero ${layout === "stack" ? "hero__layout-stack" : ""}`;
+---
+
+<section class={sectionClass}>
+  <div class="container">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <div class="hero__badge">
+          <span class="hero__badge-tag">士業・保険、様々な業界に対応</span>
+          シミュレーション × 公式LIN
+        </div>
+        <h1 class="hero__title">
+          <span class="hero__title-line"><span class="hero__hl">慰謝料・保険料</span>など</span>
+          <span class="hero__title-line"><span class="hero__title-blue">LINEで自動見積。</span></span>
+          <span class="hero__title-line" style="font-size:0.65em;margin-top:12px">そのまま、見込み客リストへ。</span>
+        </h1>
+        <p class="hero__sub">
+          交通事故の慰謝料・査定・保険料などのシミュレーションを<br />
+          <b>ノーコードで公式LINEに実装</b>。問い合わせ前の見込み客と、<br />
+          24時間自動でつながる新しい集客チャネルを提供します。
+        </p>
+        <div class="hero__cta">
+          <a href="https://lin.ee/Ylkgx2M" class="btn btn--primary btn--lg">{ctaLabel} <span class="btn__arrow">›</span></a>
+          <a href="#contact" class="btn btn--outline btn--lg">お問い合わせ</a>
+        </div>
+        <div class="hero__notes">
+          <span>初期費用0円から</span>
+          <span>最短3営業日で導入</span>
+          <span>専任サポート付き</span>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <!-- <div class="hero__sticker hero__sticker--1">導入<em>200+</em>事務所</div> -->
+        <!-- <div class="hero__sticker hero__sticker--2">問合せ<em>3.2x</em>UP</div> -->
+        <PhoneMock>
+          <LineHeader />
+          <div class="line-chat">
+            <div class="line-msg">事故の状況をいくつかお伺いします。<br />通院期間はどのくらいですか？</div>
+            <div class="line-msg line-msg--me">3ヶ月（90日）</div>
+            <div class="line-msg">ありがとうございます。<br />自動計算が完了しました ✨</div>
+            <div class="line-msg line-msg--card">
+              <div class="line-msg__head">慰謝料シミュレーション結果</div>
+              <div class="line-msg__body">
+                <div class="line-msg__row"><span>自賠責基準</span><b>¥387,000</b></div>
+                <div class="line-msg__row"><span>任意保険基準</span><b>¥520,000</b></div>
+                <div class="line-msg__big">¥1,160,000<br /><small>弁護士基準（増額目安）</small></div>
+              </div>
+            </div>
+            <div class="line-quick">
+              <span class="line-quick__btn">詳細を見る</span>
+              <span class="line-quick__btn">無料相談を申込む</span>
+            </div>
+          </div>
+        </PhoneMock>
+      </div>
+    </div>
+  </div>
+</section>

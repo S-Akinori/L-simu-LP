@@ -1,0 +1,24 @@
+---
+const { ctaLabel = "無料デモを試す" } = Astro.props;
+---
+
+<section class="final-cta" id="cta">
+  <div class="container">
+    <div class="final-cta__inner">
+      <div class="sec__eyebrow" style="color:#ffd900">GET STARTED</div>
+      <h2 class="final-cta__title">まずは<em>無料デモ</em>で<br />シミュレーション体験を。</h2>
+      <p class="final-cta__sub">
+        実際の管理画面と、LINE上での診断フローを体感いただけます。<br />
+      </p>
+      <div class="final-cta__btns">
+        <a href="https://lin.ee/Ylkgx2M" class="btn btn--primary btn--xl">{ctaLabel} <span class="btn__arrow">›</span></a>
+        <a href="#contact" class="btn btn--line btn--xl">お問い合わせ</a>
+      </div>
+      <!-- <div class="final-cta__notes">
+        <span>商談・営業なし</span>
+        <span>オンライン30分</span>
+        <span>資料ダウンロード可</span>
+      </div> -->
+    </div>
+  </div>
+</section>

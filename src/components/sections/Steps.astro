@@ -1,0 +1,30 @@
+---
+import SectionHead from "../shared/SectionHead.astro";
+
+const items = [
+  { step: "01", title: "お問い合わせ", desc: "デモご覧いただき、フォームよりお問い合わせください。", time: "所要 5分" },
+  { step: "02", title: "シナリオ設計", desc: "貴社の業務に合わせて、診断シナリオを作成。", time: "1〜3営業日" },
+  { step: "03", title: "管理画面で構築", desc: "ノーコードで質問・計算式・配信内容を編集。テストもブラウザで完結。", time: "2〜5営業日" },
+  { step: "04", title: "公開・運用開始", desc: "公式LINEで公開。運用後はダッシュボードでCV率を可視化・改善。", time: "公開当日〜" },
+];
+---
+
+<section class="sec" id="steps">
+  <div class="container">
+    <SectionHead
+      eyebrow="STEPS"
+      title="導入の流れ・<em>最短3営業日</em>で稼働"
+      lead="お問い合わせから公開まで、専任のカスタマーサクセスが伴走します。"
+    />
+    <div class="steps__grid">
+      {items.map((item) => (
+        <div class="s-card">
+          <div class="s-card__step"><span>STEP</span><b>{item.step}</b></div>
+          <h3 class="s-card__title">{item.title}</h3>
+          <p class="s-card__desc">{item.desc}</p>
+          {/* <span class="s-card__time">{item.time}</span> */}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

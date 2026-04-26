@@ -1,0 +1,51 @@
+---
+import SectionHead from "../shared/SectionHead.astro";
+import Icon from "../shared/Icon.astro";
+
+const items = [
+  {
+    num: "01",
+    icon: "robot",
+    title: "LINE登録だけで<em>24時間</em>自動見積",
+    desc: "ユーザーが公式LINEに友だち追加 → チャット形式で必要項目を回答するだけで、シミュレーションによる金額が自動算出されます。深夜でも休日でも、機会損失をゼロに。",
+    list: ["対話形式の診断フロー", "結果はリッチメッセージで表示", "そのまま予約・相談へ誘導"],
+  },
+  {
+    num: "02",
+    icon: "puzzle",
+    title: "<em>ノーコード</em>で柔軟に構築",
+    desc: "計算式・質問項目・分岐シナリオをすべて管理画面から編集可能。プログラミング不要。事務所ごとの基準・地域特性に合わせて、自由にカスタマイズできます。",
+    list: ["業種別テンプレート完備", "LINE公式の運用知識不要"],
+  },
+  {
+    num: "03",
+    icon: "chart",
+    title: "問い合わせ・<em>集客の自動化</em>",
+    desc: "診断データはCRMと連携し、温度感の高い見込み客リストとして蓄積。Step配信・セグメント配信で継続的にナーチャリング。広告流入もLINEで完結します。",
+    list: ["CRM・SFA連携", "Step配信・セグメント配信", "LINE広告との連携最適化"],
+  },
+];
+---
+
+<section class="sec sec--alt" id="features">
+  <div class="container">
+    <SectionHead
+      eyebrow="FEATURES"
+      title="選ばれる<em>3つの理由</em>"
+      lead="単なる計算ツールではなく、見込み客との接点づくりから業務効率化まで、トータルでサポートします。"
+    />
+    <div class="features__grid">
+      {items.map((item) => (
+        <div class="f-card">
+          <div class="f-card__num">{item.num}</div>
+          <div class="f-card__icon"><Icon name={item.icon} size={32} color="#fff" /></div>
+          <h3 class="f-card__title" set:html={item.title} />
+          <p class="f-card__desc">{item.desc}</p>
+          <ul class="f-card__list">
+            {item.list.map((text) => <li>{text}</li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

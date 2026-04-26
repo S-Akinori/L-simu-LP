@@ -1,0 +1,51 @@
+---
+import SectionHead from "../shared/SectionHead.astro";
+
+const items = [
+  {
+    avatar: "K",
+    title: "<em>夜間の問い合わせが3.2倍に。</em>翌朝から商談の温度感が違います",
+    quote: "弁護士基準との差額がLINE上で見えるので、相談前に「これは依頼する価値がある」と納得して連絡をくださる方が増えました。営業時間外の取りこぼしがほぼゼロになっています。",
+    profile: "弁護士法人 K&Partners様 ／ <b>従業員数 18名</b>",
+    metrics: [{ value: "3.2x", label: "問合せ件数" }, { value: "−42%", label: "対応工数" }],
+  },
+  {
+    avatar: "M",
+    title: "<em>営業ツールが一新。</em>保険提案の初動が劇的にスピードアップ",
+    quote: "保険料試算がその場でできるので、お客様も納得感を持って比較検討してくださいます。代理店としての提案力が一段上がりました。新規契約率が前年比で1.7倍に伸びています。",
+    profile: "M&M保険代理店様 ／ <b>店舗数 6拠点</b>",
+    metrics: [{ value: "1.7x", label: "新規契約率" }, { value: "−65%", label: "見積算出時間" }],
+  },
+];
+---
+
+<section class="sec sec--alt" id="cases">
+  <div class="container">
+    <SectionHead
+      eyebrow="CASE STUDIES"
+      title="<em>導入事例</em>・お客様の声"
+      lead="法律事務所、保険代理店、行政書士事務所、鑑定士事務所など、多くの事務所で活用されています。"
+    />
+    <div class="cases__grid">
+      {items.map((item) => (
+        <div class="c-card">
+          {/* <div class="c-card__quote-mark">"</div> */}
+          <div class="c-card__avatar">{item.avatar}</div>
+          <div>
+            <h3 class="c-card__title" set:html={item.title} />
+            <p class="c-card__quote">{item.quote}</p>
+            {/* <p class="c-card__profile" set:html={item.profile} /> */}
+            <div class="c-card__metrics">
+              {item.metrics.map((metric) => (
+                <div class="c-card__metric">
+                  <div class="c-card__metric-value">{metric.value}</div>
+                  <div class="c-card__metric-label">{metric.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
