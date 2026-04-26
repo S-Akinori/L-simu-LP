@@ -6,12 +6,11 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "start": "node dist/server/entry.mjs"
+    "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/node": "^9.5.5",
     "@astrojs/react": "^4.3.0",
+    "@astrojs/vercel": "^9.0.5",
     "astro": "^5.7.0",
     "nodemailer": "^8.0.6",
     "react": "^19.1.0",
